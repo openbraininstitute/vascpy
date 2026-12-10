@@ -48,7 +48,7 @@ setup(
     extras_require={
         "convert-vtk": DEPS_VTK,
         "all": DEPS_VTK + ["igraph>=0.8.0"],
-        "docs": ["sphinx", "sphinx-bluebrain-theme"],
+        "docs": ["sphinx>=8.2,<10", "obi-sphinx-theme>=2.0.0"],
     },
     packages=find_packages(),
     entry_points={"console_scripts": ["vascpy = vascpy.cli:app"]},
